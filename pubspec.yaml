@@ -1,0 +1,29 @@
+name: cim_robot
+description: CİM ENERJİ - VATOZ VISION Solar Panel Cleaning & Thermal Inspection Robot
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.1
+  wifi_scan: ^0.4.1+1
+  wifi_iot: ^0.3.19
+  permission_handler: ^11.3.1
+  file_picker: ^8.1.2
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.2
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
